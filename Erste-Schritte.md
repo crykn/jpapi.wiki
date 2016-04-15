@@ -37,7 +37,9 @@ Da wir uns nur für das am besten bewertete Spiel interessieren, brauchen wir da
 spiele[0];
 ```
 
-Auf den Titel und die durchschnittliche Bewertung können wir mit den folgenden Methoden zugreifen:
+**Zugriff auf die Informationen**
+
+Auf Informationen eines Spiels kann grundsätzlich nur über Methoden zugegriffen werden. Für den Titel und die durchschnittliche Bewertung klappt das folgendermaßen:
 ```java
 spiele[0].getName();
 spiele[0].getRating();
