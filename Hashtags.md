@@ -22,6 +22,7 @@ public class HashtagsSample {
 	public static void main(String[] args) {
 		try {
 			Project spiel = Project.getRandom();
+
 			Hashtag[] hashtags = spiel.getHashtags();
 			for (Hashtag h : hashtags) {
 				System.out.println(h.getName());
