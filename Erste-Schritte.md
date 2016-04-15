@@ -58,6 +58,7 @@ public class GetStartedSample {
 		} catch (JsonSyntaxException | IOException e) {
 			System.out.println("Fehler beim Ausführen der Anfrage");
 		}
+
 		if (spiele != null) {
 			System.out.println(spiele[0].getName());
 			System.out.println(spiele[0].getRating());
