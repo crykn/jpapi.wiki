@@ -26,17 +26,17 @@ Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bed
 
 Für unsere Zwecke brauchen wir die `getAll()`-Methode. Als Argument müssen wir übergeben, in welcher Reihenfolge die Spiele sortiert sein sollen. Für uns relevant ist hier `OrderedBy.RATING`. Damit sieht unser Code bis jetzt so aus:
 
-```
+```java
 Project[] spiele = Project.getAll(OrderedBy.RATING);
 ```
 
 Da wir uns nur für das am besten bewertete Spiel interessieren, brauchen wir das Spiel an erster Stelle:
-```
+```java
 spiele[0];
 ```
 
 Auf den Titel und die durchschnittliche Bewertung können wir mit den folgenden Methoden zugreifen:
-```
+```java
 getTitle();
 getRating();
 ```
@@ -44,7 +44,7 @@ getRating();
 **Zusammenfassung**
 
 Abschließend hier noch der komplette Source Code:
-```
+```java
 Project[] spiele = Project.getAll(OrderedBy.RATING);
 System.out.println(spiele[0].getTitle());
 System.out.println(spiele[0].getRating());
