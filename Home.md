@@ -1,0 +1,2 @@
+## Was ist jpapi?
+jpapi ist ein Java Wrapper für die [Pewn API](http://pewn.de/papi/). Es sendet die Anfragen an die offizielle Pewn API und erhält die Antwort im JSON Format. Die Antwort wird dann mit [gson](https://github.com/google/gson) zu den entsprechenden Java Objekten geparst.
