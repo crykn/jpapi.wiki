@@ -24,6 +24,8 @@ Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bed
 * `Project.get(gameid)`
 * `Project.get("username")`
 
+Alle Methoden können jeweils eine _JsonSyntaxException_ und eine _IOException_ schmeißen. _IOExceptions_ weißen auf einen Fehler beim Lesen der Seite und _JsonSyntaxExceptions_ auf einen internen Fehler beim Parsen der json-Elemente hin. 
+
 Für unsere Zwecke brauchen wir die `getAll()`-Methode. Als Argument müssen wir übergeben, in welcher Reihenfolge die Spiele sortiert sein sollen. Für uns relevant ist hier `OrderedBy.RATING`. Damit sieht unser Code bis jetzt so aus:
 
 ```java
@@ -37,15 +39,23 @@ spiele[0];
 
 Auf den Titel und die durchschnittliche Bewertung können wir mit den folgenden Methoden zugreifen:
 ```java
-getTitle();
-getRating();
+spiele[0].getName();
+spiele[0].getRating();
 ```
 
 **Zusammenfassung**
 
 Abschließend hier noch der komplette Source Code:
 ```java
-Project[] spiele = Project.getAll(OrderedBy.RATING);
-System.out.println(spiele[0].getTitle());
-System.out.println(spiele[0].getRating());
+Project[] spiele = null;
+try {
+	spiele = Project.getAll(OrderedBy.RATING);
+} catch (JsonSyntaxException | IOException e) {
+	System.out.println("Fehler beim Ausführen der Anfrage");
+}
+
+if (spiele != null) {
+	System.out.println(spiele[0].getName());
+	System.out.println(spiele[0].getRating());
+} 
 ```
