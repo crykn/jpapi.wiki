@@ -49,7 +49,7 @@ Abschließend hier noch der komplette Source Code:
 ```java
 public class GetStartedSample {
 
-	public static void mian(String... args) {
+	public static void main(String... args) {
 		Project[] spiele = null;
 		try {
 			spiele = Project.getAll(OrderedBy.RATING);
