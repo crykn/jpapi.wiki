@@ -47,15 +47,20 @@ spiele[0].getRating();
 
 Abschließend hier noch der komplette Source Code:
 ```java
-Project[] spiele = null;
-try {
-	spiele = Project.getAll(OrderedBy.RATING);
-} catch (JsonSyntaxException | IOException e) {
-	System.out.println("Fehler beim Ausführen der Anfrage");
-}
+public class GetStartedSample {
 
-if (spiele != null) {
-	System.out.println(spiele[0].getName());
-	System.out.println(spiele[0].getRating());
-} 
+	public static void mian(String... args) {
+		Project[] spiele = null;
+		try {
+			spiele = Project.getAll(OrderedBy.RATING);
+		} catch (JsonSyntaxException | IOException e) {
+			System.out.println("Fehler beim Ausführen der Anfrage");
+		}
+		if (spiele != null) {
+			System.out.println(spiele[0].getName());
+			System.out.println(spiele[0].getRating());
+		}
+	}
+
+}
 ```
