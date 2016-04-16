@@ -13,6 +13,8 @@ Um alle Informationen eines Spiels anhand des Project-Objekts erreichbar zu mach
 
 Dadurch, dass die Hashtags erst nach einer eigenen Anfrage zurückgeliefert werden, kann die `getHashtags()`-Methode bei ihrer Ausführung auch fehlschlagen und Exceptions schmeißen.
 
+Einige Hashtags haben Metatags, die synonym gebrauchte Hashtags unter einem Überbegriff zusammenfassen sollen. Wenn ein Hashtag also einen Metatag besitzt, sollte der Metatag anstelle des eigentlichen Hashtags verwendet werden.
+
 **Zusammenfassung**
 
 Abschließend hier noch der Source Code für ein funktionstüchtiges Beispiel:
