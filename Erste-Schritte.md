@@ -12,7 +12,7 @@ Ein Programm, dass das am besten bewertete Spiel auswählt und den Titel zusamme
 
 **Setup**
 
-Um zu starten benötigst du die neuste Version von jpapi, die [hier](https://github.com/crykn/jpapi/releases) zum Download steht, und die für jpapi erforderliche Version von gson. Den Link zum Download von gson findest du auf der [Startseite](https://github.com/crykn/jpapi/blob/master/README.md) des Repositories.
+Um zu starten benötigst du die neuste Version von _jpapi_, die [hier](https://github.com/crykn/jpapi/releases) zum Download steht, und die neuste Version von _gson_, die du [hier](http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.6.2%7Cjar) finden kannst.
 
 Nachdem du beide Dateien heruntergeladen hast, musst du sie zum Classpath deines Projekts hinzufügen. Ein Tutorial für den Prozess bei Eclipse findest du [hier](https://wiki.eclipse.org/FAQ_How_do_I_add_an_extra_library_to_my_project's_classpath%3F).
 
