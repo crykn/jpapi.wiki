@@ -1,1 +1,0 @@
-jpapi steht unter der [MIT License](https://github.com/crykn/jpapi/blob/master/LICENSE)
