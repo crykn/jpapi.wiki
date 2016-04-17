@@ -1,6 +1,5 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
-* **[Download]()** 
 * **[Dokumentation]()**
 * **[[Erste Schritte]]**
 * [[Hashtags]]
