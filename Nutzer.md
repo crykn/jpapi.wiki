@@ -7,7 +7,7 @@ In der Pewn-API gibt es keine direkte Methode um auf Nutzer zuzugreifen. Deswege
 * `image.getAuthor()`
 * `rating.getAuthor()`
 
-Die User-Objekte enthalten Informationen zum Profiltext, dem Level, der Anzahl der XP und dem Registrierungsdatum. Die Spiele eines Nutzers sind nicht im User-Objekt gespeichert, lassen sich aber entweder über die `getProjects()`-Methode des User-Objekts über eine neue Anfrage an die Pewn-API, oder die `get(username)`-Methode der Project-Klasse erhalten. Hat ein Nutzer keine Spiele wird ein leeres Array zurückgegeben.
+Die User-Objekte enthalten Informationen zum Profiltext, dem Level, der Anzahl der XP und dem Registrierungsdatum. Die Spiele eines Nutzers sind nicht im User-Objekt gespeichert, lassen sich aber entweder über die `getProjects()`-Methode des User-Objekts über eine neue Anfrage an die Pewn-API, oder die `get(username)`-Methode der Project-Klasse erhalten. Hat ein Nutzer keine Spiele, wird ein leeres Array zurückgegeben.
 
 **Zusammenfassung**
 
