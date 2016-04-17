@@ -1,4 +1,4 @@
-Diese Seite liefert eine kurze Einführung in Nutzer in jpapi.
+Diese Seite liefert eine kurze Einführung in Nutzer.
 
 **Zusammenfassung**
 
