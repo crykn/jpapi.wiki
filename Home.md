@@ -1,2 +1,25 @@
 ## Was ist jpapi?
-jpapi ist ein Java Wrapper für die [Pewn API](http://pewn.de/papi/). Es sendet die Anfragen an die offizielle Pewn API und erhält die Antwort im JSON Format. Die Antwort wird dann mit [gson](https://github.com/google/gson) zu den entsprechenden Java Objekten geparst.
+
+jpapi ist eine intuitiv bedienbare Java-Schnittstelle für die [[Pewn API]]. 
+
+**Informationen zu den ersten Schritten sind [hier](https://github.com/crykn/jpapi/wiki/Erste-Schritte) zu finden.**
+
+
+## Beispiel
+Hier ist ein kleines Beispiel um die grundlegende Funktionsweise des Wrappers zu demonstrieren:
+```java
+Project project = Project.get(8568);
+
+User author = project.getAuthor();
+System.out.println(author.getName());
+
+Hashtag[] hashtags = project.getHashtags();
+for (Hashtag h : hashtags) {
+	System.out.println(h.getName());
+}
+
+System.out.println(Project.getRandom().getImages()[0].getFileName());
+```
+
+## Lizenz
+jpapi steht unter der [MIT License](https://github.com/crykn/jpapi/blob/master/LICENSE)
