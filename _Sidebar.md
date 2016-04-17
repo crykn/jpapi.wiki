@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 * **[[Home]]**
-* **[Dokumentation]()**
+* **[Dokumentation](http://crykn.github.io/jpapi-javadoc/)**
 * **[[Erste Schritte]]**
 * [[Hashtags]]
 * [[Nutzer]]
