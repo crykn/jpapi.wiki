@@ -1,6 +1,6 @@
 Diese Seite liefert eine kurze Einführung in Nutzer.
 
-**Zusammenfassung**
+**Auf Nutzer zugreifen**
 
 In der Pewn-API gibt es keine direkte Methode um auf Nutzer zuzugreifen. Deswegen können Nutzer in jpapi nur als Autoren anderer Objekte erhalten werden:
 * `project.getAuthor()`
