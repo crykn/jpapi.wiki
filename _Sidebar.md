@@ -5,3 +5,4 @@
 * [[Bewertungen]]
 * [[Nutzer]]
 * [[Bilder]]
+* [[Hashtags]]
