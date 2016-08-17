@@ -2,6 +2,6 @@
 * **[[Home]]**
 * **[Dokumentation](http://crykn.github.io/jpapi-javadoc/)**
 * **[[Erste Schritte]]**
-* [[Hashtags]]
+* [[Bewertungen]]
 * [[Nutzer]]
 * [[Bilder]]
