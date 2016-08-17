@@ -12,9 +12,9 @@ Ein Programm, dass das am besten bewertete Spiel auswählt und den Titel zusamme
 
 **Setup**
 
-Um zu starten benötigst du die neuste Version von _jpapi_, die [hier](https://github.com/crykn/jpapi/releases) zum Download steht, und die neuste Version von _gson_, die du [hier](http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.6.2%7Cjar) finden kannst.
+Um zu starten benötigst Du die neuste Version von _jpapi_, die Du [hier](https://github.com/crykn/jpapi/releases) finden kannst und jeweils die aktuellesten Versionen von [_gson_](http://mvnrepository.com/artifact/com.google.code.gson/gson/), [_retrofit_](http://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit) und dem [_retrofit-gson-Adapter_](http://mvnrepository.com/artifact/com.squareup.retrofit2/converter-gson). Retrofit benötigt dabei noch [_okhttp_](http://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp) und  [_okio_](http://mvnrepository.com/artifact/com.squareup.okio/okio). Am einfachsten ist es, wenn Du _jpapi_ selbst herunterlädst und _gson_, _retrofit_ sowie den _retrofit-Adapter_ von einem Build-Tool deiner Wahl herunterladen lässt.
 
-Nachdem du beide Dateien heruntergeladen hast, musst du sie zum Classpath deines Projekts hinzufügen. Ein Tutorial für den Prozess bei Eclipse findest du [hier](https://wiki.eclipse.org/FAQ_How_do_I_add_an_extra_library_to_my_project's_classpath%3F).
+Nachdem Du die Dateien heruntergeladen hast, musst Du sie zum Classpath deines Projekts hinzufügen. Ein Tutorial für den Prozess bei Eclipse findest Du [hier](https://wiki.eclipse.org/FAQ_How_do_I_add_an_extra_library_to_my_project's_classpath%3F) (Auch das kann ein Build-Tool übernehmen).
 
 **Zufälliges Spiel auswählen**
 
@@ -22,11 +22,11 @@ Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bed
 * `Project.getAll(OrderedBy.CREATION_DATE)`
 * `Project.getRandom()`
 * `Project.get(gameid)`
-* `Project.get("username")`
+* `Project.getByUserId(userid)`
 
-Alle Methoden können jeweils eine _JsonSyntaxException_ und eine _IOException_ schmeißen. _IOExceptions_ weißen auf einen Fehler beim Lesen der Seite und _JsonSyntaxExceptions_ auf einen internen Fehler beim Parsen der json-Elemente hin. 
+Alle Methoden können jeweils eine _JsonSyntaxException_ und eine _IOException_ schmeißen. _IOExceptions_ weißen auf einen Fehler beim Lesen der Seite und _JsonSyntaxExceptions_ auf einen internen Fehler beim Parsen der JSON-Elemente hin. 
 
-Für unsere Zwecke brauchen wir die `getAll()`-Methode. Als Argument müssen wir übergeben, in welcher Reihenfolge die Spiele sortiert sein sollen. Für uns relevant ist hier `OrderedBy.RATING`. Damit sieht unser Code bis jetzt so aus:
+Für unsere Zwecke brauchen wir die `getAll()`-Methode. Als Argument müssen wir übergeben, in welcher Reihenfolge die Spiele sortiert sein sollen. Für uns relevant ist hier `OrderedBy.RATING`, also dass die Spiele nach ihrer Durchschnittsbewertung sortiert werden. Damit sieht unser Code bis jetzt so aus:
 
 ```java
 Project[] spiele = Project.getAll(OrderedBy.RATING);
