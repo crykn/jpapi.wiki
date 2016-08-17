@@ -2,7 +2,7 @@
 
 jpapi ist eine intuitiv bedienbare Java-Schnittstelle für die [[Pewn API]]. 
 
-**Informationen zu den ersten Schritten sind [hier](https://github.com/crykn/jpapi/wiki/Erste-Schritte) zu finden.**
+**Informationen zu den ersten Schritten kannst Du [hier](https://github.com/crykn/jpapi/wiki/Erste-Schritte) finden.**
 
 
 ## Beispiel
