@@ -7,7 +7,13 @@ In der Pewn-API gibt es keine direkte Methode um auf Nutzer zuzugreifen. Deswege
 * `image.getAuthor()`
 * `rating.getAuthor()`
 
-Die User-Objekte enthalten Informationen zum Profiltext, dem Level, der Anzahl der XP und dem Registrierungsdatum. Die Spiele eines Nutzers sind nicht im User-Objekt gespeichert, lassen sich aber entweder über die `getProjects()`-Methode des User-Objekts über eine neue Anfrage an die Pewn-API, oder die `get(username)`-Methode der Project-Klasse erhalten. Hat ein Nutzer keine Spiele, wird ein leeres Array zurückgegeben.
+Die User-Objekte enthalten Informationen zum Profiltext, dem Level, der Anzahl der XP und dem Registrierungsdatum. Die Spiele eines Nutzers sind nicht im User-Objekt gespeichert, lassen sich aber entweder über die `getProjects()`-Methode des User-Objekts über eine neue Anfrage an die Pewn-API, oder die `getByUserId(id)`-Methode der Project-Klasse erhalten. Hat ein Nutzer keine Spiele, wird ein leeres Array zurückgegeben.
+
+**Das Profil**
+
+Das Nutzerprofil ist in ein eigenes Objekt ausgelagert und umfasst neben der Profilbeschreibung die Webseite des Users. Der Zugriff erfolgt folgendermaßen:
+`nutzer.getProfile()`
+
 
 **Zusammenfassung**
 
@@ -21,6 +27,7 @@ public class UserSample {
 
 			User entwickler = spiel.getAuthor();
 			System.out.println(entwickler.getName());
+			System.out.println(entwickler.getProfile().getAboutText());
 
 			Project[] andereSpiele = entwickler.getProjects();
 			if (andereSpiele.length > 0)
