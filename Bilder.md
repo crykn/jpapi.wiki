@@ -8,7 +8,7 @@ Project spiel = Project.getAll(OrderedBy.RATING)[0];
 Image[] bilder = spiel.getImages();
 ```
 
-Image-Objekte speichern leider nicht die eigentlichen Daten des Bildes, sondern nur Meta-Informationen wie den Dateinamen, das Uploaddatum und den Ersteller. Um auf das eigentliche Bild zuzugreifen braucht man die `ImageProvider`-Klasse. Diese beinhaltet dafür verschiedene Methoden:
+Image-Objekte speichern leider nicht die eigentlichen Daten des Bildes, sondern nur Meta-Informationen wie den Dateinamen, das Uploaddatum und den Ersteller. Um auf das eigentliche Bild zuzugreifen wird die `ImageProvider`-Klasse benötigt. Diese beinhaltet dafür verschiedene Methoden:
 * `ImageProvider.get(project, image)`
 * `ImageProvider.get(project, image, width, height)`
 * `ImageProvider.get(gameid, "filename")`
