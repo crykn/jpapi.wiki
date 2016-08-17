@@ -15,8 +15,6 @@ Dadurch, dass die Bewertungen erst nach einer eigenen Anfrage zurückgeliefert w
 
 **Zusammenfassung**
 
-Einige Hashtags haben Metatags, die synonym gebrauchte Hashtags unter einem Überbegriff zusammenfassen sollen. Wenn ein Hashtag also einen Metatag besitzt, sollte der Metatag anstelle des eigentlichen Hashtags verwendet werden.
-
 Abschließend hier noch der Source Code für ein funktionstüchtiges Beispiel:
 ```java
 public class RatingSample {
