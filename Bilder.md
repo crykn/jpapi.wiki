@@ -32,6 +32,7 @@ Abschließend hier noch der Source Code für ein funktionstüchtiges Beispiel:
 public class ImageSample {
 
 	public static void main(String... args) {
+		Api.init();
 		Project spiel = null;
 		try {
 			spiel = Project.getAll(OrderedBy.RATING)[0];
