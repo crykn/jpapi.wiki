@@ -21,6 +21,7 @@ public class RatingSample {
 
 	public static void main(String[] args) {
 		try {
+                        Api.init();
 			Project spiel = Project.getRandom();
 
 			System.out.println("Durchschnittsbewertung: " + spiel.getRating());
