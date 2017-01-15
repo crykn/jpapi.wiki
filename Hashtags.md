@@ -9,6 +9,7 @@ Abschließend hier noch der Source Code für ein funktionstüchtiges Beispiel:
 public class HashtagsSample {
 
 	public static void main(String[] args) {
+		Api.init();
 		try {
 			Project spiel = Project.getRandom();
 
