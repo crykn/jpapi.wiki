@@ -8,6 +8,8 @@ jpapi ist eine intuitiv bedienbare Java-Schnittstelle für die [[Pewn API]].
 ## Beispiel
 Hier ist ein kleines Beispiel um die grundlegende Funktionsweise des Wrappers zu demonstrieren:
 ```java
+Api.init();
+
 Project project = Project.get(8568);
 
 User author = project.getAuthor();
