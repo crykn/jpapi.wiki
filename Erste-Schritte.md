@@ -19,7 +19,7 @@ Nachdem Du die Dateien heruntergeladen hast, musst Du sie zum Classpath deines P
 **Zufälliges Spiel auswählen**
 
 Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bedeutung. Sie beinhaltet alle dafür verfügbaren Methoden:
-* `Project.getAll(OrderedBy.CREATION_DATE)`
+* `Project.getAll(orderedBy)`
 * `Project.getRandom()`
 * `Project.get(gameid)`
 * `Project.getByUserId(userid)`
