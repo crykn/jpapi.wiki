@@ -20,8 +20,8 @@ Abschließend hier noch der Source Code für ein funktionstüchtiges Beispiel:
 public class RatingSample {
 
 	public static void main(String[] args) {
+		Api.init();
 		try {
-                        Api.init();
 			Project spiel = Project.getRandom();
 
 			System.out.println("Durchschnittsbewertung: " + spiel.getRating());
