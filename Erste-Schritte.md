@@ -21,7 +21,7 @@ Nachdem Du die Dateien heruntergeladen hast, musst Du sie zum Classpath deines P
 Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bedeutung. Sie beinhaltet alle dafür verfügbaren Methoden:
 * `Project.getAll(orderedBy)`
 * `Project.getRandom()`
-* `Project.get(gameid)`
+* `Project.getByProjectId(gameid)`
 * `Project.getByUserId(userid)`
 
 Alle Methoden können jeweils eine _JsonSyntaxException_ und eine _IOException_ schmeißen. _IOExceptions_ weißen auf einen Fehler beim Lesen der Seite und _JsonSyntaxExceptions_ auf einen internen Fehler beim Parsen der JSON-Elemente hin. 
