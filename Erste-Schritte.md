@@ -15,14 +15,14 @@ Ein Programm, dass das am besten bewertete Spiel auswählt und den Titel zusamme
 Um zu starten benötigst Du die neuste Version von _jpapi_, die Du [hier](https://github.com/crykn/jpapi/releases) finden kannst und jeweils die aktuellesten Versionen von [_gson_](http://mvnrepository.com/artifact/com.google.code.gson/gson/), [_retrofit_](http://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit) und dem [_retrofit-gson-Adapter_](http://mvnrepository.com/artifact/com.squareup.retrofit2/converter-gson). Retrofit benötigt dabei noch [_okhttp_](http://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp) und  [_okio_](http://mvnrepository.com/artifact/com.squareup.okio/okio). Am einfachsten ist es, wenn Du _jpapi_, _gson_, _retrofit_ sowie den _retrofit-Adapter_ von einem Build-Tool deiner Wahl herunterladen lässt. Das geht beispielsweise in Gradle folgendermaßen:
 ```
 repositories {
-	maven { url 'https://jitpack.io' }
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-	compile group: 'com.google.code.gson:gson:2.8.1'
-	compile group: 'com.squareup.retrofit2:retrofit:2.3.0'
-	compile group: 'com.squareup.retrofit2:converter-gson:2.3.0'
-	compile 'com.github.crykn:jpapi:0.6.0'
+    compile group: 'com.google.code.gson:gson:2.8.1'
+    compile group: 'com.squareup.retrofit2:retrofit:2.3.0'
+    compile group: 'com.squareup.retrofit2:converter-gson:2.3.0'
+    compile 'com.github.crykn:jpapi:0.6.0'
 }
 ```
 
