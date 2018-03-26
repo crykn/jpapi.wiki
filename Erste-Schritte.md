@@ -12,7 +12,7 @@ Ein Programm, dass das am besten bewertete Spiel auswählt und den Titel zusamme
 
 **Setup**
 
-Um zu starten benötigst Du die neuste Version von _jpapi_, die Du [hier](https://github.com/crykn/jpapi/releases) finden kannst und jeweils die aktuellesten Versionen von [_gson_](http://mvnrepository.com/artifact/com.google.code.gson/gson/), [_retrofit_](http://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit) und dem [_retrofit-gson-Adapter_](http://mvnrepository.com/artifact/com.squareup.retrofit2/converter-gson). Retrofit benötigt dabei noch [_okhttp_](http://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp) und  [_okio_](http://mvnrepository.com/artifact/com.squareup.okio/okio). Am einfachsten ist es, wenn Du _jpapi_, _gson_, _retrofit_ sowie den _retrofit-Adapter_ von einem Build-Tool deiner Wahl herunterladen lässt. Das geht beispielsweise in Gradle folgendermaßen:
+Um zu starten, benötigst Du die neuste Version von _jpapi_, die Du [hier](https://github.com/crykn/jpapi/releases) finden kannst, und jeweils die aktuellsten Versionen von [_gson_](http://mvnrepository.com/artifact/com.google.code.gson/gson/), [_retrofit_](http://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit) und dem [_retrofit-gson-Adapter_](http://mvnrepository.com/artifact/com.squareup.retrofit2/converter-gson). Retrofit benötigt dabei noch [_okhttp_](http://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp) und  [_okio_](http://mvnrepository.com/artifact/com.squareup.okio/okio). Am einfachsten ist es, wenn Du _jpapi_, _gson_, _retrofit_ sowie den _retrofit-Adapter_ von einem Build-Tool deiner Wahl herunterladen lässt. Das geht beispielsweise in [Gradle](https://gradle.org/) folgendermaßen:
 ```
 repositories {
     maven { url 'https://jitpack.io' }
@@ -30,7 +30,7 @@ Nachdem Du die Dateien heruntergeladen hast, musst Du sie zum Classpath deines P
 
 **Zufälliges Spiel auswählen**
 
-Für den Zugriff auf ein Spiel in jpapi ist die Project-Klasse von zentraler Bedeutung. Sie beinhaltet alle dafür verfügbaren Methoden:
+Für den Zugriff auf ein Spiel in jpapi ist die `Project`-Klasse von zentraler Bedeutung. Sie beinhaltet alle dafür verfügbaren Methoden:
 * `Project.getAll(orderedBy)`
 * `Project.getRandom()`
 * `Project.getByProjectId(gameid)`
