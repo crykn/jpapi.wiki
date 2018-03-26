@@ -22,7 +22,7 @@ dependencies {
     compile group: 'com.google.code.gson:gson:2.8.1'
     compile group: 'com.squareup.retrofit2:retrofit:2.3.0'
     compile group: 'com.squareup.retrofit2:converter-gson:2.3.0'
-    compile 'com.github.crykn:jpapi:0.6.0'
+    compile 'com.github.crykn:jpapi:0.6.1'
 }
 ```
 
